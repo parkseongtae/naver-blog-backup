@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-12-10T13:34:48.668Z",
+  "crawledAt": "2026-12-11T14:04:59.849Z",
   "blogId": "cha_j212",
   "blogName": "노래와 과학의 만남: 발성과학의 모든 것",
   "categoryNo": "16,17",
@@ -11,7 +11,7 @@
     {
       "categoryNo": "16",
       "categoryName": "발성 생체역학",
-      "totalCount": 46,
+      "totalCount": 47,
       "totalPages": 2,
       "source": "desktop"
     },
@@ -23,12 +23,12 @@
       "source": "desktop"
     }
   ],
-  "totalPosts": 53,
+  "totalPosts": 54,
   "totalByCategory": [
     {
       "categoryNo": "16",
       "category": "발성 생체역학",
-      "totalPosts": 46
+      "totalPosts": 47
     },
     {
       "categoryNo": "17",
@@ -37,6 +37,19 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "cha_j212",
+      "logNo": "224511799740",
+      "title": "성대 기능과 발성에 대한 인과성 확립 - Zhaoyan Zhang",
+      "author": "성대쟁이",
+      "category": "발성 생체역학",
+      "categoryNo": "16",
+      "requestedCategoryNo": "16",
+      "publishedAt": "23시간 전",
+      "url": "https://blog.naver.com/cha_j212/224511799740",
+      "file": "posts/cha_j212/224511799740.md",
+      "excerpt": "제가 21세기 들어서 가장 좋아하는 연구원인 Zhaoyan Zhang을 소개합니다. 이 분은 UCLA에서 연구를하고 계시며 생리적 현상과 발성 산출에 대한 직접적인 인과관계를 정리해서 연구를 하시는 분입니다.\n우리 발성기관에서 성대를 직접적으로 조작하는 근육은 TA, CT, LCA, PCA, IA 이렇게 5개가 있습니다.\n위 근육들은 성문의 모양을 바꾸는 동시에 성대의 두께도 바꾸며, 성대 "
+    },
     {
       "blogId": "cha_j212",
       "logNo": "224326337539",
